@@ -12,10 +12,6 @@ const navLinks = [
   { name: "About", href: "/about" },
   { name: "Classes", href: "/classes" },
   { name: "Trainers", href: "/trainers" },
-  { name: "Facilities", href: "/facilities" },
-  { name: "Gallery", href: "/gallery" },
-  { name: "Reviews", href: "/reviews" },
-  { name: "Membership", href: "/membership" },
   { name: "Contact", href: "/contact" },
 ];
 
